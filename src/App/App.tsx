@@ -1,8 +1,14 @@
-import { useState } from "react";
-import "./App.css";
+// import { useState } from "react";
 
 function App() {
-  return <></>;
+  return (
+    <>
+      <form>
+        <input type="text" name="username" />
+        <button type="submit">Submit</button>
+      </form>
+    </>
+  );
 }
 
 export default App;
