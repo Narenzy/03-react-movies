@@ -1,6 +1,6 @@
 // import { useState } from "react";
 
-function App() {
+export default function App() {
   return (
     <>
       <form>
@@ -10,5 +10,3 @@ function App() {
     </>
   );
 }
-
-export default App;
