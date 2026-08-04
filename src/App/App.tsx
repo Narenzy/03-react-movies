@@ -1,12 +1,14 @@
-// import { useState } from "react";
+import { useState } from "react";
+import { Toaster } from "react-hot-toast";
+import SearchBar from "../SearchBar/SearchBar";
+
+const notify = () => toast("Please enter your search query.");
 
 export default function App() {
   return (
     <>
-      <form>
-        <input type="text" name="username" />
-        <button type="submit">Submit</button>
-      </form>
+      <SearchBar onSubmit={handeleSearch} />
+      <Toaster />
     </>
   );
 }
