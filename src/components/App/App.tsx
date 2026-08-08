@@ -1,6 +1,7 @@
 import { useState } from "react";
 import toast, { Toaster } from "react-hot-toast";
 import SearchBar from "../SearchBar/SearchBar";
+import MovieGrid from "../MovieGrid/MovieGrid";
 import type { Movie } from "../../types/movie";
 import { fetchMovies } from "../../services/movieServices";
 
@@ -20,10 +21,16 @@ export default function App() {
       toast.error("Something went wrong. Please try again.");
     }
   };
+  const handleSelect = (movie: Movie): void => {
+    console.log(movie);
+  };
   return (
     <>
       <SearchBar onSubmit={handleSearch} />
       <Toaster />
+      {movies.length > 0 && (
+        <MovieGrid movies={movies} onSelect={handleSelect} />
+      )}
     </>
   );
 }

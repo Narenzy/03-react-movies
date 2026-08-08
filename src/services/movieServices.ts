@@ -19,7 +19,7 @@ export async function fetchMovies(
     params: {
       query,
       page,
-      include_adults: false,
+      include_adult: false,
       language: "en-US",
     },
     headers: {
