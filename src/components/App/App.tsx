@@ -35,7 +35,7 @@ export default function App() {
   const handleSelect = (movie: Movie): void => {
     setSelectedMovie(movie);
   };
-  const handleCloceModal = (): void => {
+  const handleCloseModal = (): void => {
     setSelectedMovie(null);
   };
   return (
@@ -52,7 +52,7 @@ export default function App() {
         )
       )}
       {selectedMovie && (
-        <MovieModal movie={selectedMovie} onClose={handleCloceModal} />
+        <MovieModal movie={selectedMovie} onClose={handleCloseModal} />
       )}
     </>
   );
