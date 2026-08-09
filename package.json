@@ -14,7 +14,8 @@
     "modern-normalize": "^3.0.1",
     "react": "^19.2.8",
     "react-dom": "^19.2.8",
-    "react-hot-toast": "^2.6.0"
+    "react-hot-toast": "^2.6.0",
+    "react-loader-spinner": "^8.0.2"
   },
   "devDependencies": {
     "@babel/core": "^7.29.7",
